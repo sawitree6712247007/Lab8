@@ -21,4 +21,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "preaw"
 include(":app")
+include(":app")
+include(":app")
  
