@@ -33,4 +33,8 @@ public class CheckListNote extends Note{
     public void setTitle(String stringOfTitle) {
 
     }
+
+    public Object getItems() {
+        return null;
+    }
 }

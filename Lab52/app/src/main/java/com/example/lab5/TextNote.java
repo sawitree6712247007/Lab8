@@ -1,8 +1,15 @@
 package com.example.lab5;
 
+import java.util.Date;
+
 public class TextNote extends Note{
     //Attribute
     private String texContent;
+
+    public TextNote(String title, Date createdDate, String content) {
+
+    }
+
     //getter method
     public String getTexContent(){
         return texContent;
